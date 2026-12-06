@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lotopia v1.1.0 — product delivery agreement and in-app purchase delivery terms.">
+  <title>Line Up (iPhone) — Product Delivery Agreement</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --paper: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+      --brand: #2F5BFF;
+      --brand-soft: #EEF2FF;
+      --ok: #059669;
+      --warn: #b45309;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 32px 20px 80px; }
+    .paper {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 40px 44px;
+      box-shadow: 0 10px 40px rgba(15, 23, 42, 0.06);
+    }
+    h1 { font-size: 1.85rem; line-height: 1.2; margin: 0 0 8px; }
+    h2 {
+      font-size: 1.15rem;
+      margin: 36px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--brand-soft);
+      color: var(--brand);
+    }
+    h3 { font-size: 1rem; margin: 22px 0 8px; }
+    p, li { font-size: 0.96rem; }
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin: 24px 0;
+      padding: 16px;
+      background: var(--brand-soft);
+      border-radius: 12px;
+      border: 1px solid #DCE4FF;
+    }
+    .meta > div {
+      font-size: 0.9rem;
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+    .meta .wide { grid-column: 1 / -1; }
+    .meta strong {
+      display: block;
+      color: var(--muted);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 4px;
+    }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.84em;
+      word-break: break-all;
+      overflow-wrap: anywhere;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: #ecfdf5;
+      color: var(--ok);
+      border: 1px solid #a7f3d0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 18px;
+      font-size: 0.9rem;
+      table-layout: fixed;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    th { background: #f1f5f9; font-weight: 600; }
+    ul { padding-left: 1.2rem; }
+    li { margin: 6px 0; }
+    .out { color: var(--warn); }
+    .sign {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 28px;
+    }
+    .sign-box {
+      border-top: 1px solid var(--ink);
+      padding-top: 8px;
+      min-height: 64px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 28px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      padding-top: 16px;
+    }
+    a { color: var(--brand); word-break: break-all; }
+    @media (max-width: 640px) {
+      .paper { padding: 28px 20px; }
+      .sign { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { background: white; }
+      .paper { box-shadow: none; border: none; padding: 0; }
+      .wrap { padding: 0; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <article class="paper">
+      <span class="badge">Source-verified · Line Up v0.1.0</span>
+      <h1>Line Up v0.1.0<br>Product Delivery Agreement</h1>
+      <p>
+        This document defines the scope, deliverables and acceptance criteria of the
+        <strong>Line Up: BBQ Tycoon Game</strong> iPhone application version <strong>0.1.0</strong>, and the terms under which
+        in-app purchases are delivered to players. All product statements are derived from the application's
+        source code; no feature that is not present in the code is included.
+      </p>
+
+      <div class="meta">
+        <div><strong>Product name</strong> Line Up: BBQ Tycoon Game</div>
+        <div><strong>Version</strong> 0.1.0</div>
+        <div><strong>Platform</strong> iPhone (iOS) · Godot 4.7 · arm64</div>
+        <div><strong>Developer</strong> Lagom Labs</div>
+        <div><strong>Document date</strong> December 6, 2026</div>
+        <div class="wide"><strong>Bundle ID</strong> <code>com.lagomlabs.lineup.bbq.tycoon.game</code></div>
+      </div>
+
+      <h2>1. Purpose</h2>
+      <p>
+        This agreement records what Line Up v0.1.0 delivers and how purchased digital items are
+        delivered. It is a product scope, acceptance and delivery document — not legal advice.
+      </p>
+
+      <h2>2. Product definition (verified)</h2>
+      <p>
+        Line Up is a <strong>casual BBQ restaurant tycoon game</strong>: the player serves the line of customers at a
+        Texas smokehouse counter by hand — slicing brisket, chopping ribs, adding sides and pouring sauce to match each
+        order — earns cash and tips, opens more counters run by helpers, upgrades the counters, the smoker and the
+        shop, and hires managers who keep the shops earning while the player is away. All gameplay runs on the
+        device; there are no accounts of its own. The progress is backed up to a cloud save in Google Firebase under
+        an anonymous ID. Optional rewarded ads and occasional interstitial ads are served by Google AdMob, optional
+        items are sold through Apple's In-App Purchase, and usage statistics and crash reports go to Google Firebase.
+      </p>
+
+      <h3>2.1 Screens</h3>
+      <table>
+        <thead><tr><th>Screen</th><th>Role</th></tr></thead>
+        <tbody>
+          <tr><td>Splash</td><td>Neon sign rising out of the smoke while the game loads</td></tr>
+          <tr><td>Counter</td><td>The smokehouse counter: the line of customers and their orders, the smoker, the tray, the helper counters; cash, streak, map, upgrades, settings, achievements, store and boost buttons</td></tr>
+          <tr><td>Upgrades</td><td>Counters (open counters and train their helpers), Kitchen (smoker, sign, knife) and Menu (new meats, sides and sauces)</td></tr>
+          <tr><td>Map</td><td>7 cities on a US map, city mastery stars, the city's shops with their managers and safes, brand upgrades</td></tr>
+          <tr><td>Daily gift</td><td>A 7-day gift, ×2 for a rewarded ad</td></tr>
+          <tr><td>While you were away</td><td>What the managers earned while the game was closed, ×2 for a rewarded ad</td></tr>
+          <tr><td>Achievements</td><td>38 achievements in four groups, each with a cash reward</td></tr>
+          <tr><td>Store</td><td>In-app products: the Starter Pack offer, cash packs and Remove Ads</td></tr>
+          <tr><td>Settings</td><td>Music, sound effects, vibration, notifications, language, usage statistics, ad privacy choices (where the law requires them), store, restore purchases, rate the game, privacy policy, terms</td></tr>
+        </tbody>
+      </table>
+
+      <h3>2.2 Gameplay (verified)</h3>
+      <ul>
+        <li>Orders made by hand: swipe to slice, tap to chop, pull, tap for sides and hold to pour sauce; tips for speed and accuracy, and a streak of perfect orders raises the pay up to ×3</li>
+        <li>A menu of 10 items (4 meats, 3 sides, 3 sauces); the smoker cooks the meat by itself and a meat cannot be sold when it runs out</li>
+        <li>The smokehouse has 5 counters: the player's and 4 run by helpers (Dolly, Earl, Rosa and Hank); the food truck, a second shop with one window, opens after 3 counters</li>
+        <li>Upgrades for the counters, the smoker, the sign and the knife; brand upgrades for every shop; city mastery with three stars</li>
+        <li>Managers (4 levels) keep a shop earning while the player is elsewhere or the game is closed; the earnings wait in the shop's safe, which holds 2 to 12 hours of earnings</li>
+        <li>7 cities on the map; Austin is playable in this version, the other 6 are shown locked ("coming in an update")</li>
+        <li>A 7-day daily gift and 38 achievements with cash rewards</li>
+        <li>Local reminders (safe full, meat running out, daily gift ready), never between 23:00 and 08:00, which the player can turn off</li>
+      </ul>
+
+      <h3>2.3 In-app products (App Store)</h3>
+      <table>
+        <thead><tr><th>Product ID</th><th>Type</th><th>Contents</th></tr></thead>
+        <tbody>
+          <tr><td><code>starter_pack</code></td><td>Permanent, once</td><td>Starter Pack: cash worth 60 minutes of income (at least 5,000) and a level-1 manager for the shop on screen, or the first owned shop without one (cash only when every shop has a manager)</td></tr>
+          <tr><td><code>no_ads</code></td><td>Permanent</td><td>Remove Ads: no interstitial ads between shops; rewarded videos stay optional</td></tr>
+          <tr><td><code>cash_pack_small</code></td><td>Consumable</td><td>Pile of Cash: cash worth 30 minutes of income at the current pace, at least 3,000</td></tr>
+          <tr><td><code>cash_pack_medium</code></td><td>Consumable</td><td>Stack of Cash: cash worth 120 minutes of income at the current pace, at least 15,000</td></tr>
+          <tr><td><code>cash_pack_large</code></td><td>Consumable</td><td>Bag of Cash: cash worth 480 minutes of income at the current pace, at least 60,000</td></tr>
+        </tbody>
+      </table>
+      <p>Prices are set on the App Store and shown by Apple in the player's local currency. There are no subscriptions.</p>
+
+      <h3>2.4 Languages (77)</h3>
+      <p>English and 76 more in the game, including Hebrew, Urdu, Arabic and Persian (right-to-left) and Chinese, Japanese and Korean.</p>
+
+      <h3>2.5 Permissions, ads &amp; analytics</h3>
+      <ul>
+        <li>Permissions iOS asks for: notifications and tracking (App Tracking Transparency, for personalized ads)</li>
+        <li>Ads: Google AdMob — rewarded ads only when the player chooses to watch one; interstitial ads when switching shops (not in the first session, removed by Remove Ads); Apple's tracking prompt; Google's consent form in the EEA, UK and Switzerland; content rated PG</li>
+        <li>Analytics: Google Firebase Analytics (can be turned off in Settings), Crashlytics crash reports, Remote Config</li>
+        <li>Account &amp; cloud: no own accounts; the save is copied to Cloud Firestore under an anonymous Firebase account, whose sign-in key the player's iCloud (key-value storage) keeps across reinstalls and iPhones</li>
+      </ul>
+
+      <h2>3. Delivery of purchased items</h2>
+      <ul>
+        <li><strong>Seller of record:</strong> purchases are made through Apple's In-App Purchase; Apple processes the payment under the App Store's terms.</li>
+        <li><strong>Delivery:</strong> items are digital and are delivered to the player's game immediately after the App Store confirms the payment, once per transaction, and the transaction is then finished with the App Store.</li>
+        <li><strong>Permanent items</strong> (starter_pack, no_ads) belong to the Apple Account used for the purchase and are restored when the game is reinstalled with the same Apple Account (Settings → Restore purchases, and at every start). The Starter Pack's cash and manager come with it only when it is restored into a game that does not have it yet.</li>
+        <li><strong>Pending payments</strong> (for example purchases waiting for Ask to Buy approval) are delivered when the App Store confirms them, including the next time the game is opened.</li>
+        <li><strong>Cash</strong> is an in-game virtual currency with no cash value. It cannot be exchanged for money, transferred or traded. It is stored on the device and in the game's cloud save: clearing app data or uninstalling removes it from the device, and the cloud save brings it back when the game is installed again with the same Apple Account and iCloud.</li>
+        <li><strong>Right of withdrawal:</strong> because digital content is delivered immediately at the player's request, the right of withdrawal ends once delivery begins, to the extent permitted by applicable law (including EU consumer law and the Turkish Regulation on Distance Contracts, Art. 15(ğ)).</li>
+        <li><strong>Refunds</strong> are handled by Apple (reportaproblem.apple.com). If an item was paid for but not delivered, contact us with the order ID from Apple's receipt email and we will deliver it or help you obtain a refund.</li>
+      </ul>
+
+      <h2>4. Release deliverables</h2>
+      <ul>
+        <li>Signed iOS app build for bundle ID <code>com.lagomlabs.lineup.bbq.tycoon.game</code>, version 0.1.0, delivered through App Store Connect</li>
+        <li>In-game text in 77 languages; App Store listing</li>
+        <li>Privacy Policy and this Delivery Agreement published and linked from the Settings screen</li>
+        <li>App Store in-app purchases created with the IDs in section 2.3</li>
+        <li>Contact: <a href="mailto:lagomlabs@gmail.com">lagomlabs@gmail.com</a></li>
+      </ul>
+
+      <h2>5. Acceptance criteria</h2>
+      <table>
+        <thead><tr><th>ID</th><th>Criterion</th><th>Verification</th></tr></thead>
+        <tbody>
+          <tr><td>C-01</td><td>Game starts, plays and saves progress locally and to the cloud save; managed shops earn while closed as described in 2.2</td><td>Device test + automated tests</td></tr>
+          <tr><td>C-02</td><td>Rewarded ads grant their reward only after the ad is watched</td><td>Device test (test ad unit)</td></tr>
+          <tr><td>C-03</td><td>Each product in 2.3 is delivered once per payment; permanent items stay unlocked on the same Apple Account</td><td>TestFlight with sandbox purchases</td></tr>
+          <tr><td>C-04</td><td>Release builds never grant store items without a confirmed payment</td><td>Code review + release build</td></tr>
+          <tr><td>C-05</td><td>All 77 languages render without missing glyphs or overflow</td><td>Automated tests + device test</td></tr>
+          <tr><td>C-06</td><td>Settings links open this agreement and the Privacy Policy</td><td>Device test</td></tr>
+        </tbody>
+      </table>
+
+      <h2>6. Out of scope</h2>
+      <ul>
+        <li>Subscriptions or paid items other than the products in 2.3</li>
+        <li>Accounts of its own (the cloud save uses an anonymous ID only)</li>
+        <li>Multiplayer, chat, leaderboards and online achievements</li>
+        <li>Messages pushed from a server (reminders are local only)</li>
+        <li>Banner ads</li>
+        <li>A web version</li>
+      </ul>
+
+      <h2>7. Reference URLs</h2>
+      <table>
+        <tbody>
+          <tr><td>Privacy Policy</td><td><a href="line-up-privacy-policy-ios.html">line-up-privacy-policy-ios.html</a></td></tr>
+          <tr><td>Delivery Agreement</td><td><a href="line-up-delivery-contract-ios.html">line-up-delivery-contract-ios.html</a></td></tr>
+          <tr><td>App Store bundle ID</td><td><code>com.lagomlabs.lineup.bbq.tycoon.game</code></td></tr>
+          <tr><td>Contact</td><td><a href="mailto:lagomlabs@gmail.com">lagomlabs@gmail.com</a></td></tr>
+          <tr><td>Document version</td><td>1.0 — December 6, 2026</td></tr>
+        </tbody>
+      </table>
+
+      <h2>8. Approval</h2>
+      <div class="sign">
+        <div class="sign-box">Provider — Name / Date / Signature</div>
+        <div class="sign-box">Client — Name / Date / Signature</div>
+      </div>
+
+      <p class="foot">© 2026 Lagom Labs. This document is for product alignment, release planning and purchase delivery.
+        Statutory consumer rights under applicable local law are not limited by it.</p>
+    </article>
+  </div>
+</body>
+</html>
