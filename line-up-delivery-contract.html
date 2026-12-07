@@ -180,7 +180,7 @@
         <tbody>
           <tr><td>Splash</td><td>Neon sign rising out of the smoke while the game loads</td></tr>
           <tr><td>Counter</td><td>The smokehouse counter: the line of customers and their orders, the smoker, the tray, the helper counters; cash, streak, map, upgrades, settings, achievements, store and boost buttons</td></tr>
-          <tr><td>Upgrades</td><td>Counters (open counters and train their helpers), Kitchen (smoker, sign, knife) and Menu (new meats, sides and sauces)</td></tr>
+          <tr><td>Upgrades</td><td>Counters (open counters and train their helpers), Kitchen (smoker, sign), Menu (new meats, sides and sauces) and Tools (knives, cutting boards and the loyalty card)</td></tr>
           <tr><td>Map</td><td>7 cities on a US map, city mastery stars, the city's shops with their managers and safes, brand upgrades</td></tr>
           <tr><td>Daily gift</td><td>A 7-day gift, ×2 for a rewarded ad</td></tr>
           <tr><td>While you were away</td><td>What the managers earned while the game was closed, ×2 for a rewarded ad</td></tr>
@@ -193,7 +193,7 @@
       <h3>2.2 Gameplay (verified)</h3>
       <ul>
         <li>Orders made by hand: swipe to slice, tap to chop, pull, tap for sides and hold to pour sauce; tips for speed and accuracy, and a streak of perfect orders raises the pay up to ×3</li>
-        <li>A menu of 10 items (4 meats, 3 sides, 3 sauces); the smoker cooks the meat by itself and a meat cannot be sold when it runs out</li>
+        <li>A menu of 21 items (7 meats, 6 sides, 4 sauces); the smoker cooks the meat by itself and a meat cannot be sold when it runs out</li>
         <li>The smokehouse has 5 counters: the player's and 4 run by helpers (Dolly, Earl, Rosa and Hank); the food truck, a second shop with one window, opens after 3 counters</li>
         <li>Upgrades for the counters, the smoker, the sign and the knife; brand upgrades for every shop; city mastery with three stars</li>
         <li>Managers (4 levels) keep a shop earning while the player is elsewhere or the game is closed; the earnings wait in the shop's safe, which holds 2 to 12 hours of earnings</li>
@@ -208,9 +208,14 @@
         <tbody>
           <tr><td><code>starter_pack</code></td><td>Permanent, once</td><td>Starter Pack: cash worth 60 minutes of income (at least 5,000) and a level-1 manager for the shop on screen, or the first owned shop without one (cash only when every shop has a manager)</td></tr>
           <tr><td><code>no_ads</code></td><td>Permanent</td><td>Remove Ads: no interstitial ads between shops; rewarded videos stay optional</td></tr>
+          <tr><td><code>golden_smoker</code></td><td>Permanent</td><td>Golden Smoker: every plate in every shop pays ×2</td></tr>
+          <tr><td><code>tycoon_bundle</code></td><td>Permanent, once</td><td>Tycoon Bundle: Remove Ads, Golden Smoker and a cash gift</td></tr>
+          <tr><td><code>gold_tools</code></td><td>Permanent</td><td>Gold Tool Set: the Golden Knife and the Golden Board for the player's own counter (small tip, pay and patience bonuses)</td></tr>
+          <tr><td><code>time_skip</code></td><td>Consumable</td><td>Time Skip: cash worth 6 hours of what every owned shop earns, at least 15,000</td></tr>
           <tr><td><code>cash_pack_small</code></td><td>Consumable</td><td>Pile of Cash: cash worth 30 minutes of income at the current pace, at least 3,000</td></tr>
           <tr><td><code>cash_pack_medium</code></td><td>Consumable</td><td>Stack of Cash: cash worth 120 minutes of income at the current pace, at least 15,000</td></tr>
           <tr><td><code>cash_pack_large</code></td><td>Consumable</td><td>Bag of Cash: cash worth 480 minutes of income at the current pace, at least 60,000</td></tr>
+          <tr><td><code>cash_pack_huge</code></td><td>Consumable</td><td>Truckload of Cash: cash worth 1440 minutes of income at the current pace, at least 250,000</td></tr>
         </tbody>
       </table>
       <p>Prices are set and shown by Google Play in the player's local currency. There are no subscriptions.</p>
@@ -223,14 +228,14 @@
         <li>Permissions: INTERNET, ACCESS_NETWORK_STATE, VIBRATE, POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED, com.android.vending.BILLING, plus the advertising-ID and technical permissions added by Google libraries</li>
         <li>Ads: Google AdMob — rewarded ads only when the player chooses to watch one; interstitial ads when switching shops (not in the first session, removed by Remove Ads); Google's consent form in the EEA, UK and Switzerland; content rated PG</li>
         <li>Analytics: Google Firebase Analytics (can be turned off in Settings), Crashlytics crash reports, Remote Config</li>
-        <li>Account &amp; cloud: no own accounts; the save is copied to Cloud Firestore under an anonymous Firebase account, which Android Auto Backup keeps across reinstalls</li>
+        <li>Account &amp; cloud: no own accounts; the save is copied to Cloud Firestore under an anonymous Firebase account, which Android Auto Backup keeps across reinstalls, and, when the player uses Google Play Games, to Play Games Saved Games; achievements also unlock in Play Games</li>
       </ul>
 
       <h2>3. Delivery of purchased items</h2>
       <ul>
         <li><strong>Seller of record:</strong> purchases are made through Google Play; Google processes the payment under the Google Play Terms of Service.</li>
         <li><strong>Delivery:</strong> items are digital and are delivered to the player's game immediately after Google Play confirms the payment. Consumable items are consumed with Google Play and then delivered once per purchase; permanent items are delivered and acknowledged with Google Play.</li>
-        <li><strong>Permanent items</strong> (starter_pack, no_ads) belong to the Google account used for the purchase and are restored when the game is reinstalled on the same Google account (Settings → Restore purchases, and at every start). The Starter Pack's cash and manager come with it only when it is restored into a game that does not have it yet.</li>
+        <li><strong>Permanent items</strong> (starter_pack, no_ads, golden_smoker, tycoon_bundle, gold_tools) belong to the Google account used for the purchase and are restored when the game is reinstalled on the same Google account (Settings → Restore purchases, and at every start). The Starter Pack's cash and manager come with it only when it is restored into a game that does not have it yet.</li>
         <li><strong>Pending payments</strong> (for example cash payments) are delivered when Google Play confirms them, including the next time the game is opened.</li>
         <li><strong>Cash</strong> is an in-game virtual currency with no cash value. It cannot be exchanged for money, transferred or traded. It is stored on the device and in the game's cloud save: clearing app data or uninstalling removes it from the device, and the cloud save brings it back when the same anonymous account is restored from Android's backup.</li>
         <li><strong>Right of withdrawal:</strong> because digital content is delivered immediately at the player's request, the right of withdrawal ends once delivery begins, to the extent permitted by applicable law (including EU consumer law and the Turkish Regulation on Distance Contracts, Art. 15(ğ)).</li>
