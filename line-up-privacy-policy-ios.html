@@ -342,7 +342,7 @@
   <h1>Your privacy, <em>kept under the lid.</em></h1>
   <div class="hero-meta">
     <span>📅 <strong>Effective date:</strong> December 6, 2026</span>
-    <span>✏️ <strong>Last updated:</strong> December 6, 2026</span>
+    <span>✏️ <strong>Last updated:</strong> December 8, 2026</span>
     <span>📱 <strong>App:</strong> Line Up: BBQ Tycoon Game for iPhone (com.lagomlabs.lineup.bbq.tycoon.game)</span>
   </div>
 </div>
@@ -383,6 +383,7 @@
       <li><strong>Cloud save key:</strong> the sign-in key of the anonymous cloud-save account described below, and the game-balance values last downloaded from Remote Config.</li>
     </ul>
     <p><strong>Cloud save (Google Firebase):</strong> the game signs in to an anonymous Firebase account — a random user ID with no name, email or phone number — and keeps a copy of your save in Cloud Firestore, in a document that only that account can read or write. The document holds the save described above (including the purchase records), your total earnings, the save format version, the time of the last upload and the platform (iOS). It is uploaded at most every five minutes while you play when something changed, and when the game goes to the background. When the game starts it merges the cloud copy with the one on your iPhone: the save with more progress wins, and purchases and achievements from both are kept. You can turn the cloud save off in Settings → Cloud save: the game then asks you to confirm, deletes the copy in the cloud right away and stops uploading; your progress stays on your device.</p>
+    <p><strong>Leaderboards (Google Firebase):</strong> the game has daily, weekly and monthly leaderboards inside the app (the longest perfect streak of the day, perfect plates of the week, money from sales of the month). For each board you appear on, Cloud Firestore keeps one entry under the same anonymous account: your score, a player name the game makes up for you (two words and a number, such as “Smoky Hank #4821”; you can roll a new one, but never type one) and the time of the last update. Every player of the game can see the entries — the made-up name, the score and the rank — but not your account ID. Nothing you type and nothing that identifies you is shown. Each period is a new board; old boards are not shown in the game. Turning the cloud save off in Settings also stops sending your scores to the leaderboards.</p>
     <p><strong>The cloud save key in iCloud:</strong> when you are signed in to iCloud, the game keeps only the sign-in key of that anonymous account (not the save itself) in your own iCloud, in Apple's key-value storage for apps. After you delete and reinstall the game, or on another iPhone with the same Apple Account, the game uses that key to find the same account and its save. The key is stored by Apple in your iCloud; we cannot read it.</p>
     <p><strong>Collected automatically by third-party services (see sections 04–06):</strong></p>
     <ul>
